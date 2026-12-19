@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DX12_Dissolve", "DX12_Dissolve\DX12_Dissolve.vcxproj", "{6F3E2B1A-8C4D-4E5F-9A7B-2D1C0E9F8A61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F3E2B1A-8C4D-4E5F-9A7B-2D1C0E9F8A61}.Debug|x64.ActiveCfg = Debug|x64
+		{6F3E2B1A-8C4D-4E5F-9A7B-2D1C0E9F8A61}.Debug|x64.Build.0 = Debug|x64
+		{6F3E2B1A-8C4D-4E5F-9A7B-2D1C0E9F8A61}.Release|x64.ActiveCfg = Release|x64
+		{6F3E2B1A-8C4D-4E5F-9A7B-2D1C0E9F8A61}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D5A7C3E-91B2-4F68-A3C4-7E2B9D1F6A05}
+	EndGlobalSection
+EndGlobal
